@@ -1,32 +1,23 @@
-# NOCTIS — strona studia detailingu
+# NOCTIS
 
-Jednostronicowa strona fikcyjnego studia detailingu premium (korekta lakieru, ceramika, folie PPF, wnętrza).
-Styl według pliku DESIGN.md (czarno-złoty system inspirowany Lamborghini): czarne tło, złote przyciski CTA,
-ogromne nagłówki wersalikami, zero zaokrągleń, heksagonalne motywy.
+Strona studia detailingu samochodowego: korekta lakieru, powłoki ceramiczne, folie PPF i wnętrza.
 
-## Jak otworzyć
-
-Wystarczy otworzyć `index.html` w przeglądarce. Nie trzeba niczego instalować.
-
-Publikacja na GitHub Pages: **Settings → Pages → Source: Deploy from a branch → `main` / root**.
+**Zobacz na żywo:** https://syginorth.github.io/detailing/
 
 ## Co jest na stronie
 
-- Hero z pokazem 3 slajdów, paskiem postępu i heksagonalnym przyciskiem pauzy
-- Manifest z napisem „zapalającym się” przy przewijaniu
-- 6 usług z cenami i czasem realizacji (przycisk „Wybierz” ustawia usługę w formularzu)
-- Sekcja studia
-- Suwak „Przed / Po”
-- 3 pakiety, 4 kroki procesu, FAQ
-- Formularz rezerwacji z walidacją i potwierdzeniem
-- Pełnoekranowe menu (Esc zamyka), wersja mobilna
+- Pokaz slajdów w hero
+- Usługi z cenami i czasem realizacji
+- Suwak „przed i po”
+- Pakiety, kroki współpracy i FAQ
+- Formularz rezerwacji z walidacją
 
-## Do podmiany przed startem
+## Technicznie
 
-- **Dane kontaktowe** (adres, telefon, e-mail) są przykładowe: szukaj `ul. Nocna 12`, `+48 500 000 000`, `noctis.example`.
-- **Ceny, statystyki i gwarancje** są przykładowe.
-- **Formularz** nigdzie jeszcze nie wysyła danych. W `index.html` znajdź komentarz
-  `Tu podłącz prawdziwą wysyłkę` i podłącz np. Formspree albo własne API.
-- **Zdjęcia** pochodzą z Unsplash i leżą w folderze `img/` (lista i źródła w `img/README.md`).
-  Na stronie firmowej najlepiej zastąpić je zdjęciami własnych realizacji, pod tymi samymi nazwami plików.
-- **Font**: LamboType z DESIGN.md nie jest publicznie dostępny, więc użyty jest Archivo (Google Fonts) w wąskiej szerokości.
+Czysty HTML, CSS i JavaScript, bez frameworków i bez kroku budowania. Działa na telefonie i komputerze.
+
+Projekt koncepcyjny: studio, ceny i dane kontaktowe są wymyślone. Zdjęcia z Unsplash, opis w `img/README.md`.
+
+---
+
+Blanhar Studio · [syginorth.github.io](https://syginorth.github.io/)
